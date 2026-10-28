@@ -1,0 +1,5 @@
+com.example.himalayanpinksalt.test.app-androidTest-0 D:\5th Semester\Mobile application development\HimalayanPinkSalt\app\build\generated\res\resValues\androidTest\debug
+com.example.himalayanpinksalt.test.app-updated_navigation_xml-1 D:\5th Semester\Mobile application development\HimalayanPinkSalt\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.himalayanpinksalt.test.app-mergeDebugAndroidTestResources-2 D:\5th Semester\Mobile application development\HimalayanPinkSalt\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.himalayanpinksalt.test.app-mergeDebugAndroidTestResources-3 D:\5th Semester\Mobile application development\HimalayanPinkSalt\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.himalayanpinksalt.test.app-debugAndroidTest-4 D:\5th Semester\Mobile application development\HimalayanPinkSalt\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

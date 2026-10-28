@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#211818</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="gray">#77716F</color>
+    <color name="salt_cream">#F4E7D8</color>
+    <color name="salt_dark">#713E43</color>
+    <color name="salt_gold">#C99A52</color>
+    <color name="salt_light">#FFF8F5</color>
+    <color name="salt_pink">#DFA5A5</color>
+    <color name="white">#FFFFFF</color>
+    <string name="about">About Us</string>
+    <string name="app_name">Himalayan Pink Salt</string>
+    <string name="choose_photo">Choose Profile Photo</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="contact">Contact</string>
+    <string name="dashboard">Home</string>
+    <string name="email">Email address</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="name">Full name</string>
+    <string name="orders">Orders</string>
+    <string name="password">Password</string>
+    <string name="products">Products</string>
+    <string name="profile">My Profile</string>
+    <string name="recover_password">Continue</string>
+    <string name="register">Create Account</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="welcome">Welcome! Discover the natural goodness of Himalayan Pink Salt.</string>
+    <style name="Theme.HimalayanPinkSalt" parent="Theme.Material3.DayNight.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:statusBarColor">@color/salt_light</item><item name="android:navigationBarColor">@color/salt_light</item><item name="android:windowLightStatusBar">true</item><item name="colorPrimary">@color/salt_dark</item><item name="colorSecondary">@color/salt_gold</item></style>
+</resources>

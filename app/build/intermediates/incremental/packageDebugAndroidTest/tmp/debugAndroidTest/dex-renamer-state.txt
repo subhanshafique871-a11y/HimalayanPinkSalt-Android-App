@@ -1,0 +1,4 @@
+#Wed Oct 28 04:20:38 PKT 2026
+base.0=D\:\\5th Semester\\Mobile application development\\HimalayanPinkSalt\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

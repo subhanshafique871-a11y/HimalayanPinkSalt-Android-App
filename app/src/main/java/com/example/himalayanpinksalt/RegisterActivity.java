@@ -1,0 +1,6 @@
+package com.example.himalayanpinksalt;
+import android.content.Intent;import android.os.Bundle;import android.widget.*;import androidx.appcompat.app.AppCompatActivity;
+public class RegisterActivity extends AppCompatActivity {
+ @Override protected void onCreate(Bundle b){super.onCreate(b);setContentView(R.layout.activity_register);EditText name=findViewById(R.id.etName),email=findViewById(R.id.etEmail),password=findViewById(R.id.etPassword),confirm=findViewById(R.id.etConfirmPassword);Button register=findViewById(R.id.btnRegister);
+ register.setOnClickListener(v->{String n=name.getText().toString().trim(),e=email.getText().toString().trim().toLowerCase(),p=password.getText().toString(),c=confirm.getText().toString();if(n.isEmpty()){name.setError("Enter your name");return;}if(!android.util.Patterns.EMAIL_ADDRESS.matcher(e).matches()){email.setError("Enter a valid email address");return;}if(p.length()<6){password.setError("Use at least 6 characters");return;}if(!p.equals(c)){confirm.setError("Passwords do not match");return;}AuthStore.saveUser(this,n,e,p);Toast.makeText(this,"Registration successful. You can now log in.",Toast.LENGTH_LONG).show();Intent i=new Intent(this,LoginActivity.class);i.putExtra("registeredEmail",e);startActivity(i);finish();});}
+}
