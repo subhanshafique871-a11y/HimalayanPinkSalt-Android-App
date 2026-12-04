@@ -1,1 +1,84 @@
-<?xml version="1.0" encoding="utf-8"?><ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/salt_light"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="26dp"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/register" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/salt_dark" android:layout_marginTop="22dp" android:layout_marginBottom="24dp"/><EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="54dp" android:background="@drawable/bg_input" android:paddingStart="16dp" android:paddingEnd="16dp" android:hint="@string/name" android:inputType="textPersonName"/><EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="12dp" android:background="@drawable/bg_input" android:paddingStart="16dp" android:paddingEnd="16dp" android:hint="@string/email" android:inputType="textEmailAddress"/><EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="12dp" android:background="@drawable/bg_input" android:paddingStart="16dp" android:paddingEnd="16dp" android:hint="@string/password" android:inputType="textPassword"/><EditText android:id="@+id/etConfirmPassword" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="12dp" android:background="@drawable/bg_input" android:paddingStart="16dp" android:paddingEnd="16dp" android:hint="@string/confirm_password" android:inputType="textPassword"/><Button android:id="@+id/btnRegister" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="22dp" android:background="@drawable/bg_primary_button" android:backgroundTint="@null" android:text="@string/register" android:textAllCaps="false" android:textColor="@color/white" android:textSize="16sp"/></LinearLayout></ScrollView>
+
+
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/crystal_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="26dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/register"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/glacier_dark"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="@string/name"
+            android:inputType="textPersonName"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="@string/password"
+            android:inputType="textPassword"/>
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="@string/confirm_password"
+            android:inputType="textPassword"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_primary_button"
+            android:backgroundTint="@null"
+            android:text="@string/register"
+            android:textAllCaps="false"
+            android:textColor="@color/text_white"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

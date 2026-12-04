@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
 
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/salt_light"
+    android:background="@color/crystal_background"
     android:fillViewport="true">
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -15,8 +17,6 @@
         android:paddingTop="38dp"
         android:paddingBottom="28dp">
 
-        <!-- Profile Heading -->
-
         <TextView
             android:id="@+id/txtProfileTitle"
             android:layout_width="0dp"
@@ -24,13 +24,11 @@
             android:text="@string/profile"
             android:textSize="29sp"
             android:textStyle="bold"
-            android:textColor="@color/salt_dark"
+            android:textColor="@color/glacier_dark"
             android:gravity="center"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
-
-        <!-- Profile Image -->
 
         <ImageView
             android:id="@+id/imgProfile"
@@ -46,8 +44,6 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
-        <!-- Choose Photo Button -->
-
         <Button
             android:id="@+id/btnChoosePhoto"
             android:layout_width="wrap_content"
@@ -57,12 +53,10 @@
             android:backgroundTint="@null"
             android:text="@string/choose_photo"
             android:textAllCaps="false"
-            android:textColor="@color/salt_dark"
+            android:textColor="@color/glacier_dark"
             app:layout_constraintTop_toBottomOf="@id/imgProfile"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
-
-        <!-- User Name -->
 
         <TextView
             android:id="@+id/txtUserName"
@@ -72,13 +66,11 @@
             android:text="Customer"
             android:textSize="22sp"
             android:textStyle="bold"
-            android:textColor="@color/salt_dark"
+            android:textColor="@color/glacier_dark"
             android:gravity="center"
             app:layout_constraintTop_toBottomOf="@id/btnChoosePhoto"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
-
-        <!-- User Email -->
 
         <TextView
             android:id="@+id/txtUserEmail"
@@ -87,13 +79,11 @@
             android:layout_marginTop="8dp"
             android:text="Email"
             android:textSize="16sp"
-            android:textColor="@color/gray"
+            android:textColor="@color/text_secondary"
             android:gravity="center"
             app:layout_constraintTop_toBottomOf="@id/txtUserName"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
-
-        <!-- Logout Button -->
 
         <Button
             android:id="@+id/btnLogout"
@@ -104,7 +94,7 @@
             android:backgroundTint="@null"
             android:text="@string/logout"
             android:textAllCaps="false"
-            android:textColor="@color/white"
+            android:textColor="@color/text_white"
             app:layout_constraintTop_toBottomOf="@id/txtUserEmail"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"

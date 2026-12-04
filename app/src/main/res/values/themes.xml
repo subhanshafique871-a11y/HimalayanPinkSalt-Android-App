@@ -1,1 +1,29 @@
-<resources><style name="Theme.HimalayanPinkSalt" parent="Theme.Material3.DayNight.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:statusBarColor">@color/salt_light</item><item name="android:navigationBarColor">@color/salt_light</item><item name="android:windowLightStatusBar">true</item><item name="colorPrimary">@color/salt_dark</item><item name="colorSecondary">@color/salt_gold</item></style></resources>
+
+
+<resources>
+
+    <style name="Theme.HimalayanPinkSalt"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:fontFamily">sans</item>
+
+        <!-- Status and Navigation Bars -->
+        <item name="android:statusBarColor">@color/glacier_dark</item>
+        <item name="android:navigationBarColor">@color/glacier_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Brand Colours -->
+        <item name="colorPrimary">@color/glacier_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+
+        <item name="colorSecondary">@color/mineral_copper</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/crystal_background</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+    </style>
+
+</resources>

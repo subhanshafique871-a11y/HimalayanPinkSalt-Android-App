@@ -21,13 +21,13 @@
                     }
                 },
                 {
-                    "source": "D:\\5th Semester\\Mobile application development\\HimalayanPinkSalt\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "source": "D:\\Android Studio\\HimalayanPinkSalt-Android-App\\app\\src\\main\\res\\values-night\\colors.xml",
                     "from": {
                         "startLines": "1,1,1,1,1,1,1,1,1",
                         "startColumns": "233,302,268,119,40,159,79,1,198",
-                        "startOffsets": "245,314,280,131,52,171,91,13,210",
+                        "startOffsets": "246,315,281,132,53,172,92,14,211",
                         "endColumns": "268,347,302,159,79,198,119,40,233",
-                        "endOffsets": "280,359,314,171,91,210,131,52,245"
+                        "endOffsets": "281,360,315,172,92,211,132,53,246"
                     },
                     "to": {
                         "startLines": "2,3,4,5,6,7,8,9,10",

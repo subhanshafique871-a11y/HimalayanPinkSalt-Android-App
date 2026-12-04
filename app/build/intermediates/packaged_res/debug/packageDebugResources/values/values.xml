@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#211818</color>
-    <color name="card_background">#FFFFFF</color>
-    <color name="gray">#77716F</color>
-    <color name="salt_cream">#F4E7D8</color>
-    <color name="salt_dark">#713E43</color>
-    <color name="salt_gold">#C99A52</color>
-    <color name="salt_light">#FFF8F5</color>
-    <color name="salt_pink">#DFA5A5</color>
-    <color name="white">#FFFFFF</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="copper_dark">#B98258</color>
+    <color name="crystal_background">#F3EDE3</color>
+    <color name="divider_color">#D9D2C8</color>
+    <color name="error_color">#B3261E</color>
+    <color name="glacier_dark">#142B32</color>
+    <color name="glacier_light">#24434A</color>
+    <color name="input_background">#FFFFFF</color>
+    <color name="mineral_copper">#D9A477</color>
+    <color name="mineral_teal">#648C88</color>
+    <color name="mineral_teal_light">#DCE9E5</color>
+    <color name="success_color">#477B62</color>
+    <color name="text_primary">#24383A</color>
+    <color name="text_secondary">#657477</color>
+    <color name="text_white">#FFFFFF</color>
     <string name="about">About Us</string>
     <string name="app_name">Himalayan Pink Salt</string>
     <string name="choose_photo">Choose Profile Photo</string>
@@ -28,5 +34,26 @@
     <string name="register">Create Account</string>
     <string name="reset_password">Reset Password</string>
     <string name="welcome">Welcome! Discover the natural goodness of Himalayan Pink Salt.</string>
-    <style name="Theme.HimalayanPinkSalt" parent="Theme.Material3.DayNight.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:statusBarColor">@color/salt_light</item><item name="android:navigationBarColor">@color/salt_light</item><item name="android:windowLightStatusBar">true</item><item name="colorPrimary">@color/salt_dark</item><item name="colorSecondary">@color/salt_gold</item></style>
+    <style name="Theme.HimalayanPinkSalt" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:fontFamily">sans</item>
+
+        
+        <item name="android:statusBarColor">@color/glacier_dark</item>
+        <item name="android:navigationBarColor">@color/glacier_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        
+        <item name="colorPrimary">@color/glacier_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+
+        <item name="colorSecondary">@color/mineral_copper</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+
+        
+        <item name="android:windowBackground">@color/crystal_background</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+    </style>
 </resources>

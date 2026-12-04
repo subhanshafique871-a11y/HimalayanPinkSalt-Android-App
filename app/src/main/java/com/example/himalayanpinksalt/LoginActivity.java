@@ -28,28 +28,33 @@ public class LoginActivity extends AppCompatActivity {
   register = findViewById(R.id.registerText);
   forgot = findViewById(R.id.forgotPasswordText);
 
-  // Fill email if returning from registration or password reset
   String savedEmail = getIntent().getStringExtra("email");
+
   if (savedEmail != null) {
    emailInput.setText(savedEmail);
   }
 
   loginButton.setOnClickListener(v -> loginUser());
 
-  register.setOnClickListener(v ->
-          startActivity(new Intent(
-                  LoginActivity.this,
-                  RegisterActivity.class
-          )));
+  register.setOnClickListener(v -> {
+   Intent intent = new Intent(
+           LoginActivity.this,
+           RegisterActivity.class
+   );
+   startActivity(intent);
+  });
 
-  forgot.setOnClickListener(v ->
-          startActivity(new Intent(
-                  LoginActivity.this,
-                  ForgotPasswordActivity.class
-          )));
+  forgot.setOnClickListener(v -> {
+   Intent intent = new Intent(
+           LoginActivity.this,
+           ForgotPasswordActivity.class
+   );
+   startActivity(intent);
+  });
  }
 
  private void loginUser() {
+
   String email = emailInput.getText().toString().trim();
   String password = passwordInput.getText().toString();
 
@@ -71,25 +76,36 @@ public class LoginActivity extends AppCompatActivity {
    return;
   }
 
-  if (AuthStore.loginMatches(this, email, password)) {
+  try {
+   if (AuthStore.loginMatches(this, email, password)) {
+
+    Toast.makeText(
+            this,
+            "Login successful!",
+            Toast.LENGTH_SHORT
+    ).show();
+
+    Intent intent = new Intent(
+            LoginActivity.this,
+            DashboardActivity.class
+    );
+
+    intent.putExtra("userEmail", email);
+    startActivity(intent);
+    finish();
+
+   } else {
+    Toast.makeText(
+            this,
+            "Invalid email or password. Please register first or check your details.",
+            Toast.LENGTH_LONG
+    ).show();
+   }
+
+  } catch (Exception e) {
    Toast.makeText(
            this,
-           "Login successful!",
-           Toast.LENGTH_SHORT
-   ).show();
-
-   Intent intent = new Intent(
-           LoginActivity.this,
-           DashboardActivity.class
-   );
-   intent.putExtra("userEmail", email);
-   startActivity(intent);
-   finish();
-
-  } else {
-   Toast.makeText(
-           this,
-           "Invalid email or password. Please register first or check your details.",
+           "Login error: " + e.getMessage(),
            Toast.LENGTH_LONG
    ).show();
   }
