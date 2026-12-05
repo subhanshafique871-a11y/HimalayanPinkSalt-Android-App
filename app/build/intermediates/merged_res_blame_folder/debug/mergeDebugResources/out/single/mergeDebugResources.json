@@ -1,62 +1,66 @@
 [
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_forgot_password.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_forgot_password.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\item_product.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_splash.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_splash.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_products.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_products.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_item_product.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/item_product.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\drawable_bg_module_card.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\drawable\\bg_module_card.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/drawable_bg_secondary_button.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/drawable/bg_secondary_button.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_drawer_header.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\drawer_header.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_products.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_products.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_profile.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/drawable_bg_module_card.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/drawable/bg_module_card.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_register.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/drawable_bg_input.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/drawable/bg_input.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\drawable_bg_primary_button.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\drawable\\bg_primary_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\drawable_bg_secondary_button.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\drawable\\bg_secondary_button.xml"
     },
     {
         "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_dashboard.xml.flat",
         "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_dashboard.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_drawer_header.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/drawer_header.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_forgot_password.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_login.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_login.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_login.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_register.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_register.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\drawable\\bg_avatar.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_profile.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_profile.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_reset_password.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_reset_password.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/drawable_bg_avatar.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/drawable/bg_avatar.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\drawable\\bg_input.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/layout_activity_reset_password.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/layout/activity_reset_password.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_splash.xml"
     },
     {
-        "merged": "com.example.himalayanpinksalt.app-debug-33:/drawable_bg_primary_button.xml.flat",
-        "source": "com.example.himalayanpinksalt.app-main-35:/drawable/bg_primary_button.xml"
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-debug-33:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\9.3.0\\com.example.himalayanpinksalt.app-main-35:\\layout\\activity_dashboard.xml"
     }
 ]

@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.drawerlayout.widget.DrawerLayout;
 
 import com.google.android.material.tabs.TabLayout;
+import androidx.core.view.GravityCompat;
 
 public class DashboardActivity extends AppCompatActivity {
 
@@ -99,8 +100,13 @@ public class DashboardActivity extends AppCompatActivity {
 
   findViewById(R.id.btnBack).setOnClickListener(v -> finish());
 
-  findViewById(R.id.btnDrawer).setOnClickListener(v ->
-          drawerLayout.openDrawer(findViewById(R.id.navigationDrawer)));
+  findViewById(R.id.btnDrawer).setOnClickListener(v -> {
+   if (!drawerLayout.isDrawerOpen(GravityCompat.START)) {
+    drawerLayout.openDrawer(GravityCompat.START);
+   } else {
+    drawerLayout.closeDrawer(GravityCompat.START);
+   }
+  });
  }
 
  private void setupDrawer() {

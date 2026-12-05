@@ -5,7 +5,8 @@
     android:id="@+id/drawerLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/crystal_background">
+    android:background="@color/crystal_background"
+    android:fitsSystemWindows="true">
 
     <!-- Main dashboard content -->
     <LinearLayout
@@ -264,6 +265,7 @@
         android:layout_height="match_parent"
         android:layout_gravity="start"
         android:background="@color/crystal_background"
+        android:elevation="16dp"
         android:orientation="vertical">
 
         <include layout="@layout/drawer_header" />
